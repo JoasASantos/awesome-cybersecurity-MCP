@@ -35,6 +35,9 @@ A curated list of tools, servers, and resources related to the **Model Context P
 - [DMontgomery40/pentest-mcp](https://github.com/DMontgomery40/pentest-mcp)  
   Structured MCP platform supporting full-scope pentesting, including scanners and exploit tools.
 
+- [Citedrelevance/breachspider-mcp](https://github.com/Citedrelevance/breachspider-mcp)  
+  ICS/OT and IT vulnerability intelligence: matches devices by vendor, product and firmware version to the CVEs affecting that exact version, with source advisories (vendor CSAF, CISA ICS, NVD), vendor fixes and CISA KEV status.
+
 ---
 
 ## 🔬 Reverse Engineering & IDA MCPs
