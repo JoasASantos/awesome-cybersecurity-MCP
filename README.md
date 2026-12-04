@@ -20,6 +20,8 @@ A curated list of tools, servers, and resources related to the **Model Context P
 
 ## 🛠️ MCP Servers for Pentesting & Security
 
+- [CQR-Cybersecurity-LLC/insomnia-mcp](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp)
+  All-in-one offensive security, multi-language SAST/taint, live secret validation, Web DAST, OSINT, 21,100+ 1-Day CVE verification, and 29-protocol network enumeration MCP server (160 tools via `https://mcp.insom.ai/mcp` or local CLI).
 - [zinja-coder/jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server)  
   MCP server designed for static APK analysis using Jadx, enabling remote command execution.
 
@@ -34,6 +36,9 @@ A curated list of tools, servers, and resources related to the **Model Context P
 
 - [DMontgomery40/pentest-mcp](https://github.com/DMontgomery40/pentest-mcp)  
   Structured MCP platform supporting full-scope pentesting, including scanners and exploit tools.
+
+- [emirmrkaljevic/iotaudit](https://github.com/emirmrkaljevic/iotaudit)  
+  Local MCP server and CLI for auditing smart-home devices on your own network: captures and analyzes traffic, port scans, default credential checks and UPnP mappings, with an A to F grade per device.
 
 - [Citedrelevance/breachspider-mcp](https://github.com/Citedrelevance/breachspider-mcp)  
   ICS/OT and IT vulnerability intelligence: matches devices by vendor, product and firmware version to the CVEs affecting that exact version, with source advisories (vendor CSAF, CISA ICS, NVD), vendor fixes and CISA KEV status.
