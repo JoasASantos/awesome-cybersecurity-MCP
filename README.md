@@ -546,6 +546,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [promptfoo](https://www.promptfoo.dev/docs/red-team/mcp-security-testing/) 🧩 — Red-team testing framework with MCP proxy.
 - [eqtylab/mcp-guardian](https://github.com/eqtylab/mcp-guardian) 🧩🏠 — Proxy and access control.
 - [riseandignite/mcp-shield](https://github.com/riseandignite/mcp-shield) 🧩🏠 — Security scanner for MCP servers.
+- [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) 🧩🏠 — Rule-based scanner for agent skills with a stdio MCP server (`ironheights mcp`) that returns allow/blocked verdicts before install and pins MCP tool descriptions to flag drift.
 - [stacklok/toolhive](https://github.com/stacklok/toolhive) 🧩🏠 — Secure MCP deployment/registry.
 - [shinzo-labs/heimdall](https://github.com/shinzo-labs/heimdall) 🧩🏠 — Access control and governance for MCP tools.
 - [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) 🧩🏠 — Pin and diff tool contracts to catch silent drift.
