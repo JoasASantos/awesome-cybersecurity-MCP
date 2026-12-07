@@ -300,6 +300,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 
 ## DFIR & Digital Forensics
 
+- [9-Security/MyIRTeam](https://github.com/9-Security/MyIRTeam) 🧩🏠📦 — Windows DFIR MCP servers that give an AI agent bounded access to EVTX, registry, triage collections, capa and YARA-X, with a hash-chained custody ledger.
 - [bornpresident/Volatility-MCP-Server](https://github.com/bornpresident/Volatility-MCP-Server) 🧩🏠 — Automated memory forensics with Volatility 3.
 - [0xhackerfren/Windows-Memory-Forensics-MCP](https://github.com/0xhackerfren/Windows-Memory-Forensics-MCP) 🧩🏠 — Memory dumps via Volatility 3, MemProcFS, CLR/SOS and YARA.
 - [socfortress/velociraptor-mcp-server](https://github.com/socfortress/velociraptor-mcp-server) 🧩☁️ — Velociraptor DFIR querying and investigation workflows.
