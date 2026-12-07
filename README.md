@@ -507,6 +507,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [OpenBait lookalike domains](https://openbait.com/tools/typosquat-check) 🧩☁️ — Brand-lookalike domain discovery.
 - [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) 🧩☁️ — Crypto phishing-site detection.
 - [badchars/darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) 🧩🏠 — Credential/breach and phishing infrastructure intelligence.
+- [techkar1m/scanify-mcp](https://github.com/techkar1m/scanify-mcp) 🏛️☁️ — Checks a link before an agent opens it, and a sign-in or payment page before it types a password or pays; answers allow, review or block with the reasons.
 
 ## Privacy, DLP & Data Security
 
