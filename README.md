@@ -529,6 +529,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [TheSkeenAdvantage/mcp-bitisght](https://github.com/TheSkeenAdvantage/mcp-bitisght) 🧩☁️ — BitSight third-party security-risk monitoring.
 - [CallMarcus/security-scorecard-mcp](https://github.com/CallMarcus/security-scorecard-mcp) 🧩☁️ — SecurityScorecard issue triage, asset discovery and score analysis.
 - [leroylim/upguard-cyberrisk-mcp-server-nodejs](https://github.com/leroylim/upguard-cyberrisk-mcp-server-nodejs) 🧩☁️ — UpGuard CyberRisk assessment.
+- [lrnzsp/globalvisions-agent-data-mcp](https://github.com/lrnzsp/globalvisions-agent-data-mcp) 🧩🏠 — EU AI Act risk-tier classification, Google OSV.dev CVE lookups, SEC EDGAR filings, EU TED tenders, US Federal Register rules and openFDA recalls with free 3-record live previews.
 
 ## AI, LLM & MCP Security
 
