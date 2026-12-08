@@ -350,6 +350,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) · [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) 🏛️🏠 — Secret scanning; MCP wrappers available via [hackerdogs](https://github.com/hackerdogs-ai/hd-mcpservers-docker).
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) 🏛️☁️ — Repository, issue, PR and diff access for secret/code triage.
 - [aristiun/aribot-mcp](https://github.com/aristiun/aribot-mcp) 🧩☁️ — STRIDE/LINDDUN threat modeling mapped to NIST/ISO 27001/SOC 2, plus code/CI/CD/cloud/API scanning.
+- [bradley0710/shipvet](https://github.com/bradley0710/shipvet) 🧩🏠 — Local zero-dependency stdio MCP server (10 read-only tools) and CLI auditing 7-ecosystem slopsquatting, hardcoded secrets, BiDi prompt injections, Terraform/Kubernetes/GitHub Actions IaC flaws, OpenAPI specs, and GPL/AGPL copyleft risks offline.
 
 ## DAST, Web & API Testing
 
