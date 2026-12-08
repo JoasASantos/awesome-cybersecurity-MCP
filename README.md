@@ -494,6 +494,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [EzequielLech/chainguard-mcp](https://github.com/EzequielLech/chainguard-mcp) 🧩☁️ — EVM/Solana wallet security: EIP-7702 hijacks, ERC-20 allowances, Token-2022 audits.
 - [iriscan.app/mcp](https://iriscan.app/mcp) 🧩☁️ — Wallet attribution, funding sources, mixer/bridge tracing and labels.
 - [LakeSky/bridge-watch](https://github.com/LakeSky/bridge-watch) 🧩☁️ — On-chain address intelligence and bridge-transfer alerts.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) 🧩☁️ — Prepaid spend-only MCP server with Ed25519 signing, paid KYT crypto address risk screening (TRON USDT, ETH, BTC), virtual Visa/Mastercard cards, travel eSIMs, and zero crypto-withdrawal endpoints (keyless docs at `https://imbawallet.com/mcp/docs`).
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) 🧩☁️ — General EVM interaction across Ethereum, Base, Arbitrum, Polygon and more.
 - [sumsun-dev/awesome-web3-claude](https://github.com/sumsun-dev/awesome-web3-claude/blob/main/README_EN.md) 📚 — Web3 MCP/agent directory including onchain, smart-contract and DeFi servers.
 
