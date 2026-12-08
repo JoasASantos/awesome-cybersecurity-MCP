@@ -495,6 +495,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [iriscan.app/mcp](https://iriscan.app/mcp) 🧩☁️ — Wallet attribution, funding sources, mixer/bridge tracing and labels.
 - [LakeSky/bridge-watch](https://github.com/LakeSky/bridge-watch) 🧩☁️ — On-chain address intelligence and bridge-transfer alerts.
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) 🧩☁️ — General EVM interaction across Ethereum, Base, Arbitrum, Polygon and more.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) 🧩☁️ — Pay-per-call on-chain security audits exposing EVM bytecode and EIP-3009 settlement-hook inspection ($0.02 Base USDC) and Solana SPL rug-pull concentration checks ($0.05 Base USDC) via x402 v2 and Streamable HTTP MCP (`/mcp`).
 - [sumsun-dev/awesome-web3-claude](https://github.com/sumsun-dev/awesome-web3-claude/blob/main/README_EN.md) 📚 — Web3 MCP/agent directory including onchain, smart-contract and DeFi servers.
 
 ## Phishing & Email Security
