@@ -234,6 +234,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [badchars/darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) 🧩🏠 — Breach, ransomware, stealer-log, Tor and blockchain intelligence (66 tools).
 - [CheckLeaked](https://checkleaked.cc/developers) 🧩☁️ — Breach lookups, stealer logs, hash cracking and password checks (40+ tools).
 - [XposedOrNot](https://github.com/XposedOrNot/XposedOrNot-API) 🧩☁️ — Email/domain breach history and public breach catalog.
+- [haveibeenransom.com — Have I Been Ransomed? MCP](https://haveibeenransom.com/howmcp) 🏛️☁️ — Email/domain exposure checks in ransomware and breach data for authorized targets, with match counts and up to 10 related sources.
 
 ## Bug Bounty Platforms
 
