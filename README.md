@@ -539,6 +539,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) 🧩🏠 — Scans MCP servers for threats and findings.
 - [tayler-id/mcphound](https://github.com/tayler-id/mcphound) 🧩🏠 — Attack paths, tool poisoning, typosquats, CVEs, trust scores and rug-pull detection.
 - [tamish560/mcprobe](https://github.com/tamish560/mcprobe) 🧩🏠 — Go single-binary scanner for tool-description injection, shadowing and drift (text/JSON/SARIF).
+- [ApatheticMioz/clawguard](https://github.com/ApatheticMioz/clawguard) 🧩🏠 — Zero-dependency scanner for agent harness configs, MCP server definitions and skill files; flags plaintext credentials, unpinned packages, shell-piped installs and wildcard permissions.
 - [ModelContextProtocol-Security/mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) 🧩🏠 — CSA MCP Security initiative server audit.
 - [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) 📚 — Comprehensive MCP security checklist.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) 🧩🏠 — Runtime policy enforcement and audit logging.
