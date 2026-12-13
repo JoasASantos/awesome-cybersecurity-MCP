@@ -555,6 +555,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
 - [agentfence/agentfence](https://github.com/agentfence/agentfence) 🧩 — Platform for testing AI-agent security.
+- [webinstudio-plugins/webin-mcpize-intel-server](https://github.com/webinstudio-plugins/webin-mcpize-intel-server) 🧩☁️ — Keyless 19-tool Streamable HTTP MCP security and intelligence server covering prompt-injection and Unicode-tag defense, PII redaction, SQL/JWT/ReDoS/MCP config linting, SSRF checks, and live OSV/DNS audits with free previews, Stripe tiers, and Base USDC x402 billing.
 - [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) 🧩🏠 — Deliberately vulnerable MCP server for CTF/training.
 - [invariantlabs-ai/mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) 🧩 — Tool-poisoning/injection PoCs.
 - [slowmist/MasterMCP](https://github.com/slowmist/MasterMCP) 🧩 — Cross-MCP attack research toolkit.
