@@ -147,6 +147,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [zoomeye-ai/mcp_zoomeye](https://github.com/zoomeye-ai/mcp_zoomeye) 🏛️🏠 — ZoomEye dork-based Internet-asset search with caching and pagination.
 - [LeakIX/leakix-mcp](https://github.com/LeakIX/leakix-mcp) 🏛️☁️ — Service/leak search, host/domain lookup, subdomains, exposure reports.
 - [pipeworx-io/mcp-securitytrails](https://github.com/pipeworx-io/mcp-securitytrails) 🧩☁️ — SecurityTrails domain recon, subdomains, DNS history and WHOIS.
+- [WhoisFreaks/whoisfreaks-mcp-server](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) 🏛️☁️ — Official hosted server for live, historical and reverse WHOIS, DNS history, subdomains, SSL certificates and domain reputation.
 - [Ta0ing/MCP-SecurityTools](https://github.com/Ta0ing/MCP-SecurityTools) 🧩📦 — Collection including Uncover (FOFA/Shodan), Enscan and related recon tools.
 - [wappalyzer/mcp](https://github.com/wappalyzer/mcp) 🏛️🏠 — Official Wappalyzer technology fingerprinting and subdomain lookup.
 - [devkindhq/whatweb-mcp](https://github.com/devkindhq/whatweb-mcp) 🧩🏠 — Dockerized WhatWeb fingerprinting with scan status and stored results.
