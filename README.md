@@ -371,6 +371,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — MCP supply-chain provenance, DNS-AID/DNSSEC/DANE and OAuth metadata audit.
 - [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) 🧩🏠 — Pin/diff MCP tool contracts to catch silent schema and instruction drift.
 - [hexablob/ismalicious-mcp-server](https://github.com/hexablob/ismalicious-mcp-server) 🧩☁️ — Reputation and prompt-injection checks before an agent acts.
+- [siopenany/just-mcps: dependency-risk-research-mcp](https://github.com/siopenany/just-mcps/tree/main/packages/dependency-risk-research-mcp) 🧩🏠 — Package registry and Maven artifact metadata plus known-vulnerability queries for a package version or commit, for dependency risk reviews.
 
 ---
 
