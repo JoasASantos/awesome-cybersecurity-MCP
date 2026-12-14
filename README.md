@@ -339,6 +339,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 ## SAST, SCA & Secret Scanning
 
 - [semgrep/semgrep](https://github.com/semgrep/semgrep) 🏛️🏠 — `semgrep mcp`: static analysis, vulnerability patterns and custom rule authoring.
+- [persooninc/shipreadymetrics-mcp](https://github.com/persooninc/shipreadymetrics-mcp) 🏛️☁️ — Scans AI-built and vibe-coded apps for security and vulnerability gaps and turns the results into one fix-first queue (read-only, public repositories only).
 - [snyk/studio-mcp](https://github.com/snyk/studio-mcp) 🏛️🏠 — Code, dependency, IaC, container, secret, SBOM and package-health scans.
 - [snyk/saw-mcp](https://github.com/snyk/saw-mcp) 🏛️☁️ — DAST target onboarding, authenticated scans and finding triage (formerly Probely).
 - [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) 🏛️☁️ — Code analysis, issue triage and security-hotspot review.
