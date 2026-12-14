@@ -481,6 +481,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 
 - [quantakrypto/pqc-tools](https://github.com/quantakrypto/pqc-tools) 🧩🏠 — Post-quantum readiness: scan code/dependencies for quantum-vulnerable RSA/ECDSA/ECDH, plan migration and verify fixes (offline, zero deps, Apache-2.0).
 - [acumenix/astracipher](https://github.com/acumenix/astracipher) 🧩🏠 — W3C DID/VC identity with NIST ML-DSA-65 (FIPS 204) hybrid PQC signatures and capability-bounded authorization.
+- [PQBlocks/pqblocks-mcp](https://github.com/PQBlocks/pqblocks-mcp) 🧩🏠 — Read-only stdio server (no dependencies, no network calls) that recommends post-quantum packages, returns snippets and flags classical crypto names in configs by name matching, not as a security verdict.
 - [MorDavid/hashcat-mcp](https://github.com/MorDavid/hashcat-mcp) 🧩🏠 — Hash cracking and cryptographic workflow orchestration.
 - [zent7x/mcp-guard](https://github.com/zent7x/mcp-guard) 🧩🏠 — Local JWT decode and algorithm/expiry/security warnings.
 - [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) 🏛️🏠 — PKI, secrets and key-material operations.
