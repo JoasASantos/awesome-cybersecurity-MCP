@@ -507,6 +507,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [OpenBait lookalike domains](https://openbait.com/tools/typosquat-check) 🧩☁️ — Brand-lookalike domain discovery.
 - [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) 🧩☁️ — Crypto phishing-site detection.
 - [badchars/darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) 🧩🏠 — Credential/breach and phishing infrastructure intelligence.
+- [QuorumProof](https://quorumproof.com/docs/) 🏛️☁️ — Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, registry `com.quorumproof/quorumproof-mcp`) for deterministic live domain DNS, DMARC, SPF, CAA, and DNSSEC security posture audits.
 
 ## Privacy, DLP & Data Security
 
