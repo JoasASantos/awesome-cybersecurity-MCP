@@ -1,4 +1,4 @@
-# 🛡️ Awesome Cybersecurity MCP
+﻿# 🛡️ Awesome Cybersecurity MCP
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -552,6 +552,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall) 🧩🏠 — Provenance gateway rejecting untrusted tool-result flows.
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — Supply-chain and transport provenance auditing.
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) 🧩🏠 — Local-first security controls for agent actions and MCP tool calls.
+- [Juanwar89/tablens-mcp](https://github.com/Juanwar89/tablens-mcp) 🧩🏠 — Opt-in Chrome MV3 and local Python MCP bridge that inspects logged-in browser tabs with 287 MB/s C++20/Python secret redaction (JWTs, API keys, Luhn cards) and human Approve/Reject action gates.
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
 - [agentfence/agentfence](https://github.com/agentfence/agentfence) 🧩 — Platform for testing AI-agent security.
