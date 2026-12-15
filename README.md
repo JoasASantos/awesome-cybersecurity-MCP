@@ -492,6 +492,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) 🏛️☁️ — Token security, malicious-address and phishing detection, NFT/approval security across EVM, Solana, Tron and Sui.
 - [blockscout/mcp-server](https://github.com/blockscout/mcp-server) 🏛️☁️ — Multi-chain balances, tokens, NFTs, contract metadata/ABI and read-only contract calls.
 - [EzequielLech/chainguard-mcp](https://github.com/EzequielLech/chainguard-mcp) 🧩☁️ — EVM/Solana wallet security: EIP-7702 hijacks, ERC-20 allowances, Token-2022 audits.
+- [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) 🧩🏠 — Read-only Solana token risk scanner MCP server: price, market cap, liquidity, holders, mint and freeze authority, LP lock and RugCheck score, with no wallet or API key.
 - [iriscan.app/mcp](https://iriscan.app/mcp) 🧩☁️ — Wallet attribution, funding sources, mixer/bridge tracing and labels.
 - [LakeSky/bridge-watch](https://github.com/LakeSky/bridge-watch) 🧩☁️ — On-chain address intelligence and bridge-transfer alerts.
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) 🧩☁️ — General EVM interaction across Ethereum, Base, Arbitrum, Polygon and more.
