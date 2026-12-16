@@ -558,6 +558,8 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) 🧩🏠 — Deliberately vulnerable MCP server for CTF/training.
 - [invariantlabs-ai/mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) 🧩 — Tool-poisoning/injection PoCs.
 - [slowmist/MasterMCP](https://github.com/slowmist/MasterMCP) 🧩 — Cross-MCP attack research toolkit.
+- [trustabl/agent-reliability-analyzer](https://github.com/trustabl/agent-reliability-analyzer) 🏛️🏠 — Deterministic scanner for agent and MCP server code that flags vague tool descriptions, untyped parameters, missing timeouts, absent guardrails and over-broad tool grants, and applies fixes (text/JSON/SARIF).
+- [trustabl/agent-network-access-probe](https://github.com/trustabl/agent-network-access-probe) 🏛️🏠 — Runs an agent tool in a network-blocked sandbox and drafts a least-privilege egress allow list from the destinations it actually reaches, with Sigstore-signed run manifests.
 - [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) · [OWASP MCP Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) · [NSA MCP Security Guide](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF) 📚 — Standards and guidance.
 - [tamish560/awesome-mcp-security](https://github.com/tamish560/awesome-mcp-security) · [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) 📚 — Curated MCP security tooling and research.
 
