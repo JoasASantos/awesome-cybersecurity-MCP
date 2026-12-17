@@ -371,6 +371,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — MCP supply-chain provenance, DNS-AID/DNSSEC/DANE and OAuth metadata audit.
 - [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) 🧩🏠 — Pin/diff MCP tool contracts to catch silent schema and instruction drift.
 - [hexablob/ismalicious-mcp-server](https://github.com/hexablob/ismalicious-mcp-server) 🧩☁️ — Reputation and prompt-injection checks before an agent acts.
+- [CRAVigil](https://glama.ai/mcp/connectors/io.github.coobeet/cravigil) 🏛️☁️ — EU Cyber Resilience Act (Article 14) remote Streamable HTTP MCP server for BSI TR-03183-2 SBOM checks, CISA KEV, ENISA EUVD, and OSV vulnerability triage.
 
 ---
 
@@ -529,6 +530,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [TheSkeenAdvantage/mcp-bitisght](https://github.com/TheSkeenAdvantage/mcp-bitisght) 🧩☁️ — BitSight third-party security-risk monitoring.
 - [CallMarcus/security-scorecard-mcp](https://github.com/CallMarcus/security-scorecard-mcp) 🧩☁️ — SecurityScorecard issue triage, asset discovery and score analysis.
 - [leroylim/upguard-cyberrisk-mcp-server-nodejs](https://github.com/leroylim/upguard-cyberrisk-mcp-server-nodejs) 🧩☁️ — UpGuard CyberRisk assessment.
+- [DoraFolio](https://glama.ai/mcp/connectors/io.github.coobeet/dorafolio) 🏛️☁️ — EU DORA Register of Information (ITS 2024/2956) remote Streamable HTTP MCP server for EBA DPM 4.0 error diagnostics and live GLEIF LEI reconciliation.
 
 ## AI, LLM & MCP Security
 
