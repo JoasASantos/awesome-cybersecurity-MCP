@@ -380,6 +380,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 
 - [awslabs/mcp](https://github.com/awslabs/mcp) 🏛️☁️ — Official AWS MCP servers, including the Well-Architected Security server (GuardDuty, Security Hub, Inspector, IAM Access Analyzer).
 - [awslabs/sra-verify-mcp](https://github.com/awslabs/sra-verify-mcp) 🏛️☁️ — AWS Security Reference Architecture checks across 20 security services.
+- [Clayton DevSecOps MCP](https://claytoncyber.com/.well-known/mcp/devsecops-server-card.json) 🏛️☁️ — Free keyless Streamable HTTP endpoint (`https://claytoncyber.com/mcp/devsecops`) offering 13 offline static security auditors for AWS/GCP/Azure IAM, Kubernetes, Dockerfiles, GitHub Actions, CSP/CORS, JWT, OAuth/OIDC, SSH, Nginx/Caddy TLS, ReDoS regex, IPv4 CIDR/IMDS, and NIST SP 800-63B-4.
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) 🏛️☁️ — WAF, edge logs, Cloudflare One CASB and SaaS misconfiguration checks.
 - [cohere-ai/cohere-security-toolkit — Wiz](https://github.com/cohere-ai/cohere-security-toolkit/tree/main/wiz-security) 🧩☁️ — Wiz issue triage, toxic combinations, CVEs, posture and compliance.
 - [Chichis/Prisma-Cloud-MCP](https://github.com/Chichis/Prisma-Cloud-MCP) 🧩☁️ — Read-only alerts, asset search, compliance, vulnerabilities and policies.
