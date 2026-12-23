@@ -553,6 +553,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — Supply-chain and transport provenance auditing.
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) 🧩🏠 — Local-first security controls for agent actions and MCP tool calls.
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
+- [dankezo/antiRea](https://github.com/dankezo/antiRea) 🧩🏠 — Bot-abuse metering/advisory MCP server for AI agents that scores automated-abuse signals and returns advisory allow/challenge/block decisions.
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
 - [agentfence/agentfence](https://github.com/agentfence/agentfence) 🧩 — Platform for testing AI-agent security.
 - [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) 🧩🏠 — Deliberately vulnerable MCP server for CTF/training.
