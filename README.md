@@ -310,6 +310,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Arkime native MCP endpoint](https://arkime.com/settings#mcp-settings) 🏛️☁️ — Built-in `POST /mcp` for session search, aggregations and cont3xt.
 - [nagameTW/mcp-server-malcolm](https://github.com/nagameTW/mcp-server-malcolm) 🧩☁️ — Malcolm Zeek/Suricata/Arkime/NetBox queries (read-only default).
 - [Fleet MCP](https://fleetdm.com/guides/fleet-mcp) 🏛️☁️ — osquery data, host policies and vulnerabilities.
+- [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) 🏛️🏠 — Zero-dependency read-only MIT MCP server (stdio + Streamable HTTP) for local PDF redaction-leak and metadata forensics (raw bytes & `/FlateDecode` streams, XMP/Info metadata, incremental `%%EOF` revisions) plus 25 deterministic PDF/OOXML fixtures.
 
 ## Malware Analysis & Sandboxing
 
