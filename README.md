@@ -552,6 +552,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall) 🧩🏠 — Provenance gateway rejecting untrusted tool-result flows.
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — Supply-chain and transport provenance auditing.
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) 🧩🏠 — Local-first security controls for agent actions and MCP tool calls.
+- [lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit) 🧩🏠 — Zero-dependency MCP security & interoperability scanner (25 deterministic rules for tool poisoning, prompt injection, SSRF & schema compliance) with stdio MCP server (--mcp), SARIF 2.1.0 CLI, GitHub Action, and live web scanner.
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
 - [agentfence/agentfence](https://github.com/agentfence/agentfence) 🧩 — Platform for testing AI-agent security.
