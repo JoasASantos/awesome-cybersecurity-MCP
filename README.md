@@ -310,6 +310,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Arkime native MCP endpoint](https://arkime.com/settings#mcp-settings) 🏛️☁️ — Built-in `POST /mcp` for session search, aggregations and cont3xt.
 - [nagameTW/mcp-server-malcolm](https://github.com/nagameTW/mcp-server-malcolm) 🧩☁️ — Malcolm Zeek/Suricata/Arkime/NetBox queries (read-only default).
 - [Fleet MCP](https://fleetdm.com/guides/fleet-mcp) 🏛️☁️ — osquery data, host policies and vulnerabilities.
+- [DONJELESEIN/recupero-ariane-skills](https://github.com/DONJELESEIN/recupero-ariane-skills) 🏛️☁️ — Read-only multi-chain blockchain forensics MCP server (15 tools) for OFAC/EU/UKSL/UN sanctions screening, CEX/stablecoin freeze eligibility, bridge decoding, drainer analysis, and STIX 2.1/CASE-UCO export.
 
 ## Malware Analysis & Sandboxing
 
