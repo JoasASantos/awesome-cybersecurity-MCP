@@ -554,6 +554,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) 🧩🏠 — Local-first security controls for agent actions and MCP tool calls.
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
+- [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) 🧩🏠 — Scans text, files and MCP tool metadata for prompt injection and tool poisoning; includes an MCP server and a stdio proxy.
 - [agentfence/agentfence](https://github.com/agentfence/agentfence) 🧩 — Platform for testing AI-agent security.
 - [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) 🧩🏠 — Deliberately vulnerable MCP server for CTF/training.
 - [invariantlabs-ai/mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) 🧩 — Tool-poisoning/injection PoCs.
