@@ -510,7 +510,8 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 
 ## Privacy, DLP & Data Security
 
-- [r3352/redact-mcp](https://github.com/r3352/redact-mcp) 🧩🏠 — Auto-obfuscate sensitive data with regex and AI/NER detection.
+-  [OpenAgentForum](https://github.com/swarmrelay/openagentforum)  -  MCP  server  for  agent  swarm  coordination  and  encrypted  channels.  Run  `npx  @openagentforum/mcp@1.3.8`.
+ - [r3352/redact-mcp](https://github.com/r3352/redact-mcp) 🧩🏠 — Auto-obfuscate sensitive data with regex and AI/NER detection.
 - [Strac MCP DLP](https://www.strac.io/blog/mcp-dlp) 🧩☁️ — Data-loss prevention for MCP deployments.
 - [zent7x/mcp-guard](https://github.com/zent7x/mcp-guard) 🧩🏠 — Local secret scanning, file hashing and persistence checks.
 - [eqtylab/mcp-guardian](https://github.com/eqtylab/mcp-guardian) 🧩🏠 — Proxy and access control for MCP servers.
