@@ -361,6 +361,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [bhavsec/autopentest-ai](https://github.com/bhavsec/autopentest-ai) · [0xSteph/pentest-ai](https://github.com/0xSteph/pentest-ai) — agentic web testing.
 - [Cyreslab-AI/shodan-mcp-server](https://github.com/Cyreslab-AI/shodan-mcp-server) · [Rapid7 NodeZero](https://github.com/horizon3ai/h3-cli/tree/public/mcp) — exposure and validation.
 - [Akto MCP Server](https://www.akto.io/mcp) 🧩☁️ — API discovery and security testing (BOLA/BFLA, auth, etc.).
+- [Barrion MCP Server](https://barrion.io/mcp) 🏛️☁️ — Starts passive website scans (TLS, headers, cookies, DNS) and reads back the results, with OAuth sign-in and a free plan.
 - [modelcontextprotocol/servers — Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) 🏛️🏠 — Lightweight HTTP fetch for manual request crafting.
 
 ## Supply Chain Security
