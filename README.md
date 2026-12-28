@@ -484,6 +484,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [MorDavid/hashcat-mcp](https://github.com/MorDavid/hashcat-mcp) 🧩🏠 — Hash cracking and cryptographic workflow orchestration.
 - [zent7x/mcp-guard](https://github.com/zent7x/mcp-guard) 🧩🏠 — Local JWT decode and algorithm/expiry/security warnings.
 - [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) 🏛️🏠 — PKI, secrets and key-material operations.
+- [R7lab/pqc-radar](https://github.com/R7lab/pqc-radar) 🧩☁️🏠 — Zero-dependency Python RFC 8446 5-group Post-Quantum TLS 1.3 (ML-KEM) and SSH wire prober, GitHub Action CI gate, and MCP server (stdio, OCI, and hosted remote endpoint).
 
 ## Web3 & Blockchain Security
 
