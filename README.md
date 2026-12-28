@@ -491,6 +491,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Cyfrin/aderyn](https://github.com/Cyfrin/aderyn) 🏛️🏠 — Fast Solidity static analysis.
 - [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) 🏛️☁️ — Token security, malicious-address and phishing detection, NFT/approval security across EVM, Solana, Tron and Sui.
 - [blockscout/mcp-server](https://github.com/blockscout/mcp-server) 🏛️☁️ — Multi-chain balances, tokens, NFTs, contract metadata/ABI and read-only contract calls.
+- [adityawirawan002/solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) 🧩🏠☁️ — Solana SPL token safety audit (mint/freeze authority, liquidity, holder concentration, rug-check) and non-custodial Jupiter Ultra V2 swap MCP server.
 - [EzequielLech/chainguard-mcp](https://github.com/EzequielLech/chainguard-mcp) 🧩☁️ — EVM/Solana wallet security: EIP-7702 hijacks, ERC-20 allowances, Token-2022 audits.
 - [iriscan.app/mcp](https://iriscan.app/mcp) 🧩☁️ — Wallet attribution, funding sources, mixer/bridge tracing and labels.
 - [LakeSky/bridge-watch](https://github.com/LakeSky/bridge-watch) 🧩☁️ — On-chain address intelligence and bridge-transfer alerts.
