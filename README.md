@@ -559,6 +559,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [invariantlabs-ai/mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) 🧩 — Tool-poisoning/injection PoCs.
 - [slowmist/MasterMCP](https://github.com/slowmist/MasterMCP) 🧩 — Cross-MCP attack research toolkit.
 - [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) · [OWASP MCP Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) · [NSA MCP Security Guide](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF) 📚 — Standards and guidance.
+- [yanstd888/bloodwall](https://github.com/yanstd888/bloodwall) 🧩🏠 — Security control for MCP and coding agents: scans MCP configs and skills, hash-pins approved tool descriptions, redacts secrets in tool output.
 - [tamish560/awesome-mcp-security](https://github.com/tamish560/awesome-mcp-security) · [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) 📚 — Curated MCP security tooling and research.
 
 ## Learning, CTF & Labs
