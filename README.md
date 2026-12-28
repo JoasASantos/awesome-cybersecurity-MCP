@@ -551,6 +551,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) 🧩🏠 — Pin and diff tool contracts to catch silent drift.
 - [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall) 🧩🏠 — Provenance gateway rejecting untrusted tool-result flows.
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — Supply-chain and transport provenance auditing.
+- [hadjsaidaissa8-ctrl/hadj-studio-automation-kit](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) 🏛️ 🏠 — Audits FastAPI and n8n automation workflows over MCP for security and compliance vulnerabilities with an MIT open-source kit and optional self-hosted institutional licenses ($2,500/mo fixed, no discounts).
 - [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) 🧩🏠 — Local-first security controls for agent actions and MCP tool calls.
 - [SiliconPsycheLabs/gate](https://github.com/SiliconPsycheLabs/gate) 🧩🏠 — Cedar-based tool-call policy gate (enforce mode required for blocking).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Vulnerability scanner for agent workflows and LLMs.
