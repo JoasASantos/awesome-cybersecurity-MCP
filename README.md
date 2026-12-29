@@ -560,6 +560,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [slowmist/MasterMCP](https://github.com/slowmist/MasterMCP) 🧩 — Cross-MCP attack research toolkit.
 - [OWASP MCP Top 10](https://owasp.org/www-project-mcp-top-10/) · [OWASP MCP Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) · [NSA MCP Security Guide](https://media.defense.gov/2026/Jun/02/2003943289/-1/-1/0/CSI_MCP_SECURITY.PDF) 📚 — Standards and guidance.
 - [tamish560/awesome-mcp-security](https://github.com/tamish560/awesome-mcp-security) · [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) 📚 — Curated MCP security tooling and research.
+- [sunwen1983/auditgate](https://github.com/sunwen1983/auditgate) 🧩🏠 — Scans MCP configs and agent skills for unapproved capabilities: write-access servers without confirmation gates, plaintext API keys, hidden shell access, unpinned packages, and instructions that tell the agent to hide actions.
 
 ## Learning, CTF & Labs
 
