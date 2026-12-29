@@ -589,6 +589,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [scboln/Offensive-MCP-Servers-List](https://github.com/scboln/Offensive-MCP-Servers-List) — Offensive MCP servers.
 - [ismailkho/awesome-mcp-servers-security](https://github.com/ismailkho/awesome-mcp-servers-security) — Scored security MCP directory.
 - [mcp.so](https://mcp.so) · [Glama](https://glama.ai/mcp/servers) · [Not Human Search](https://nothumansearch.ai) · [Signal Lab](https://signal-lab.qdt.ai) — Directories and discovery.
+- [MCP Stack](https://mcp-stack-directory.vercel.app) 🧩 ☁️ — Searchable directory of 63 MCP servers with documented transports, authentication notes and setup commands.
 
 ### Clients & hosts
 
