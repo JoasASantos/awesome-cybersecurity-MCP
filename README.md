@@ -541,6 +541,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [tamish560/mcprobe](https://github.com/tamish560/mcprobe) 🧩🏠 — Go single-binary scanner for tool-description injection, shadowing and drift (text/JSON/SARIF).
 - [ModelContextProtocol-Security/mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit) 🧩🏠 — CSA MCP Security initiative server audit.
 - [slowmist/MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist) 📚 — Comprehensive MCP security checklist.
+- [npgamesbazar-sudo/mcp-config-audit](https://github.com/npgamesbazar-sudo/mcp-config-audit) — Audits MCP client config files for security risks before you run them: shell execution, broad filesystem access, plaintext secrets, insecure transport, unpinned packages and privileged Docker flags, with a zero-dependency CLI plus a browser demo that never uploads the config.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) 🧩🏠 — Runtime policy enforcement and audit logging.
 - [General-Analysis/mcp-guard](https://github.com/General-Analysis/mcp-guard) · [GenTelLab/MCP-Guard](https://github.com/GenTelLab/MCP-Guard) 🧩🏠 — Prompt-injection defense and defense-in-depth research framework.
 - [promptfoo](https://www.promptfoo.dev/docs/red-team/mcp-security-testing/) 🧩 — Red-team testing framework with MCP proxy.
