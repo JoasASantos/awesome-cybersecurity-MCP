@@ -161,6 +161,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Mearman/mcp-wayback-machine](https://github.com/Mearman/mcp-wayback-machine) 🧩🏠 — CDX search, snapshot retrieval/saving and snapshot comparison.
 - [badchars/osint-mcp-server](https://github.com/badchars/osint-mcp-server) 🧩📦 — Multi-source OSINT across Shodan, VirusTotal, Censys, SecurityTrails, DNS, WHOIS, CT and BGP.
 - [scottycwilsono/threat-intel-toolkit](https://github.com/scottycwilsono/threat-intel-toolkit) 🧩📦 — AbuseIPDB + VirusTotal + Shodan IP-enrichment workflows.
+- [AttackScout/attackscout-mcp](https://github.com/AttackScout/attackscout-mcp) 🏛️🏠 — Read-only audit of what a domain exposes publicly: TLS, DNS, registration and email authentication findings, with a grade and expiry dates.
 
 ## OSINT & Social Intelligence
 
