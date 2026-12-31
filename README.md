@@ -535,6 +535,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 > The agent supply chain is now a first-class security domain. These tools audit MCP servers, defend agents, and test LLM workflows.
 
 - [invariantlabs-ai/mcp-scan](https://github.com/invariantlabs-ai/mcp-scan) 🧩🏠 — Detects prompt injection, tool poisoning and MCP security issues.
+- [banderBR/mcp-score](https://github.com/banderBR/mcp-score) 🧩🏠 — zero-dependency Python CLI, GitHub Action and MCP server that  audits  MCP  servers  and  scores  quality  and  security  out  of  100,  with  findings.  MIT;  install  from  GitHub.
 - [snyk/agent-scan](https://github.com/snyk/agent-scan) 🧩🏠 — Security scanner for AI agents, MCP servers and agent skills.
 - [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) 🧩🏠 — Scans MCP servers for threats and findings.
 - [tayler-id/mcphound](https://github.com/tayler-id/mcphound) 🧩🏠 — Attack paths, tool poisoning, typosquats, CVEs, trust scores and rug-pull detection.
