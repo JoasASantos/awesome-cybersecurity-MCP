@@ -516,6 +516,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [eqtylab/mcp-guardian](https://github.com/eqtylab/mcp-guardian) 🧩🏠 — Proxy and access control for MCP servers.
 - [ressl/mcp-firewall](https://github.com/ressl/mcp-firewall) 🧩🏠 — Policy enforcement, threat detection and compliance-ready audit logging.
 - [Alepha188838884/context-firewall](https://github.com/Alepha188838884/context-firewall) 🧩🏠 — Provenance-aware MCP proxy that blocks untrusted tool-result data flows.
+- [Orhan-Said/little-snitch-mcp-server](https://github.com/Orhan-Said/little-snitch-mcp-server) 🧩🏠 — Little Snitch firewall rules, traffic history and logs on macOS (read-only default).
 
 ## Compliance, GRC & Risk
 
