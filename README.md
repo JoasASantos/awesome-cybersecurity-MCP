@@ -570,6 +570,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) 📚 — 817 structured cybersecurity skills mapped to MITRE ATT&CK and other frameworks (skills, not MCP servers).
 - [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) 🧩 — OSINT skills pack (not an MCP server).
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security) 🧩 — Agent/LLM vulnerability scanner.
+- [RansomLeak MCP security exercises](https://ransomleak.com/catalogue/ai-security/) 🏛️☁️ — Browser-based exercises on the OWASP MCP Top 10, including tool poisoning, token exposure and shadow servers (training, not an MCP server).
 
 ---
 
