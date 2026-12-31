@@ -501,6 +501,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 
 - [pipeworx-io/mcp-urlscan-io](https://github.com/pipeworx-io/mcp-urlscan-io) 🧩☁️ — URL/phishing investigation, search, result retrieval and scan submission.
 - [BurtTheCoder/mcp-dnstwist](https://github.com/BurtTheCoder/mcp-dnstwist) 🧩🏠 — Typosquatting and phishing-domain detection.
+- [carthagesys/towerguard-mcp](https://github.com/carthagesys/towerguard-mcp) 🧩🏠 - Read-only domain launch security and email deliverability auditor checking HTTPS, TLS, HSTS, CSP, cookies, security.txt, SPF, DMARC, and CAA.
 - [Geoff-Robin/Email-Phishing-Detection-MCP](https://github.com/Geoff-Robin/Email-Phishing-Detection-MCP) 🧩🏠 — ONNX classifier that labels email text as normal or phishing.
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🧩☁️ — 8-check domain audit: SPF, DMARC, SSL, headers, DNSSEC, ports and fix snippets.
 - [hexablob/ismalicious-mcp-server](https://github.com/hexablob/ismalicious-mcp-server) 🧩☁️ — Reputation and prompt-injection scans of untrusted text.
