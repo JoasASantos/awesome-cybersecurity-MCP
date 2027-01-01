@@ -296,6 +296,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [Voidly MCP](https://www.npmjs.com/package/@voidly/mcp-server) 🧩☁️ — Global internet-censorship intelligence (OONI/IODA/CensoredPlanet).
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) 🧩📦 — Cyber-threat and geopolitical OSINT with semantic search.
 - [OpenCTI community MCP](https://github.com/zxzinn/opencti-mcp) 🧩🏠 — Natural-language access to OpenCTI reports, campaigns, patterns and indicators.
+- [Opportify](https://www.opportify.ai/docs/integrations/mcp-connector/overview) 🏛️☁️ — Fraud-risk checks for email addresses, IP addresses and sign-up or form submissions, returning a score with reason codes.
 - [Wazuh](https://github.com/gbrigandi/mcp-server-wazuh) · [MISP](https://github.com/MISP/misp-mcp) · [OpenCTI](https://docs.opencti.io/latest/deployment/mcp-server/) — see SIEM/DFIR sections.
 
 ## DFIR & Digital Forensics
