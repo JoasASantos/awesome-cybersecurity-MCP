@@ -371,6 +371,7 @@ For hosted servers, add the URL (Streamable HTTP) and complete OAuth/API-key set
 - [jonadas-tech/agentic-perimeter](https://github.com/jonadas-tech/agentic-perimeter) 🧩🏠 — MCP supply-chain provenance, DNS-AID/DNSSEC/DANE and OAuth metadata audit.
 - [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare) 🧩🏠 — Pin/diff MCP tool contracts to catch silent schema and instruction drift.
 - [hexablob/ismalicious-mcp-server](https://github.com/hexablob/ismalicious-mcp-server) 🧩☁️ — Reputation and prompt-injection checks before an agent acts.
+- [treecreeper-dev/check](https://github.com/treecreeper-dev/check) 🏛️☁️ — Dated change history of public agent skills and MCP servers, with a client that checks a project against it.
 
 ---
 
